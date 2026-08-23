@@ -1,0 +1,187 @@
+{
+  "sales": [
+    {
+      "id": "INV-4821",
+      "customerId": "CUS-001",
+      "customerName": "Jane Wanjiru",
+      "customerPhone": "+254 712 445 902",
+      "items": [
+        { "medicineId": "PHM-001", "name": "Paracetamol 500mg", "qty": 2, "unitPrice": 50 },
+        { "medicineId": "PHM-002", "name": "Amoxicillin 250mg", "qty": 1, "unitPrice": 120 },
+        { "medicineId": "PHM-004", "name": "Vitamin C Syrup", "qty": 4, "unitPrice": 220 },
+        { "medicineId": "PHM-003", "name": "Insulin Injection", "qty": 1, "unitPrice": 950 }
+      ],
+      "itemCount": 6,
+      "payment": "M-Pesa",
+      "reference": "QK73HD9021",
+      "time": "14:32",
+      "date": "2026-08-16",
+      "subtotal": 2050,
+      "vat": 290,
+      "total": 2340,
+      "status": "Paid",
+      "servedBy": "Sarah Mwangi",
+      "till": "Till 2"
+    },
+    {
+      "id": "INV-4820",
+      "customerId": "CUS-002",
+      "customerName": "David Otieno",
+      "customerPhone": "+254 733 118 240",
+      "items": [
+        { "medicineId": "PHM-006", "name": "Cetirizine 10mg", "qty": 3, "unitPrice": 40 },
+        { "medicineId": "PHM-007", "name": "Ibuprofen 400mg", "qty": 1, "unitPrice": 70 }
+      ],
+      "itemCount": 3,
+      "payment": "Cash",
+      "reference": "CASH-4820",
+      "time": "14:08",
+      "date": "2026-08-16",
+      "subtotal": 741,
+      "vat": 119,
+      "total": 860,
+      "status": "Paid",
+      "servedBy": "Sarah Mwangi",
+      "till": "Till 2"
+    },
+    {
+      "id": "INV-4819",
+      "customerId": "CUS-003",
+      "customerName": "Faith Njeri",
+      "customerPhone": "+254 720 664 118",
+      "items": [
+        { "medicineId": "PHM-001", "name": "Paracetamol 500mg", "qty": 4, "unitPrice": 50 },
+        { "medicineId": "PHM-015", "name": "Omeprazole 20mg", "qty": 3, "unitPrice": 140 },
+        { "medicineId": "PHM-016", "name": "Digital Thermometer", "qty": 2, "unitPrice": 1200 }
+      ],
+      "itemCount": 9,
+      "payment": "Card",
+      "reference": "CARD-8841",
+      "time": "13:47",
+      "date": "2026-08-16",
+      "subtotal": 4414,
+      "vat": 706,
+      "total": 5120,
+      "status": "Pending",
+      "servedBy": "Sarah Mwangi",
+      "till": "Till 2"
+    },
+    {
+      "id": "INV-4818",
+      "customerId": "CUS-004",
+      "customerName": "Samuel Kiptoo",
+      "customerPhone": "+254 701 992 336",
+      "items": [
+        { "medicineId": "PHM-011", "name": "Diclofenac Gel", "qty": 1, "unitPrice": 260 },
+        { "medicineId": "PHM-010", "name": "ORS Sachets", "qty": 1, "unitPrice": 30 }
+      ],
+      "itemCount": 2,
+      "payment": "M-Pesa",
+      "reference": "QK71LM4410",
+      "time": "13:12",
+      "date": "2026-08-16",
+      "subtotal": 414,
+      "vat": 66,
+      "total": 480,
+      "status": "Refunded",
+      "servedBy": "Sarah Mwangi",
+      "till": "Till 2"
+    },
+    {
+      "id": "INV-4817",
+      "customerId": "CUS-005",
+      "customerName": "Amina Hassan",
+      "customerPhone": "+254 745 220 771",
+      "items": [
+        { "medicineId": "PHM-012", "name": "Loratadine 10mg", "qty": 4, "unitPrice": 55 },
+        { "medicineId": "PHM-010", "name": "ORS Sachets", "qty": 10, "unitPrice": 30 }
+      ],
+      "itemCount": 4,
+      "payment": "Cash",
+      "reference": "CASH-4817",
+      "time": "13:58",
+      "date": "2026-08-16",
+      "subtotal": 1017,
+      "vat": 163,
+      "total": 1180,
+      "status": "Paid",
+      "servedBy": "Sarah Mwangi",
+      "till": "Till 2"
+    },
+    {
+      "id": "INV-4816",
+      "customerId": "CUS-008",
+      "customerName": "Paul Mwangi",
+      "customerPhone": "+254 701 553 260",
+      "items": [{ "medicineId": "PHM-007", "name": "Ibuprofen 400mg", "qty": 2, "unitPrice": 70 }],
+      "itemCount": 2,
+      "payment": "M-Pesa",
+      "reference": "QK70PP1180",
+      "time": "13:41",
+      "date": "2026-08-16",
+      "subtotal": 552,
+      "vat": 88,
+      "total": 640,
+      "status": "Paid",
+      "servedBy": "Sarah Mwangi",
+      "till": "Till 2"
+    },
+    {
+      "id": "INV-4815",
+      "customerId": "CUS-007",
+      "customerName": "Grace Otieno",
+      "customerPhone": "+254 720 118 447",
+      "items": [
+        { "medicineId": "PHM-004", "name": "Vitamin C Syrup", "qty": 5, "unitPrice": 220 },
+        { "medicineId": "PHM-008", "name": "Zinc Tablets", "qty": 2, "unitPrice": 90 }
+      ],
+      "itemCount": 7,
+      "payment": "Card",
+      "reference": "CARD-8830",
+      "time": "13:20",
+      "date": "2026-08-16",
+      "subtotal": 3000,
+      "vat": 480,
+      "total": 3480,
+      "status": "Paid",
+      "servedBy": "Sarah Mwangi",
+      "till": "Till 2"
+    },
+    {
+      "id": "INV-4814",
+      "customerId": "CUS-011",
+      "customerName": "Brian Kimani",
+      "customerPhone": "+254 738 441 095",
+      "items": [{ "medicineId": "PHM-011", "name": "Diclofenac Gel", "qty": 1, "unitPrice": 260 }],
+      "itemCount": 1,
+      "payment": "Cash",
+      "reference": "CASH-4814",
+      "time": "12:55",
+      "date": "2026-08-16",
+      "subtotal": 224,
+      "vat": 36,
+      "total": 260,
+      "status": "Refunded",
+      "servedBy": "Sarah Mwangi",
+      "till": "Till 2"
+    }
+  ],
+  "paymentMix": [
+    { "method": "M-Pesa", "amount": 5120, "share": 58, "colorToken": "accent-green" },
+    { "method": "Cash", "amount": 2140, "share": 24, "colorToken": "accent-teal" },
+    { "method": "Card", "amount": 1240, "share": 14, "colorToken": "accent-blue" },
+    { "method": "Insurance", "amount": 440, "share": 4, "colorToken": "accent-purple" }
+  ],
+  "hourlyTakings": [
+    { "hour": "08", "amount": 320 },
+    { "hour": "09", "amount": 610 },
+    { "hour": "10", "amount": 880 },
+    { "hour": "11", "amount": 1240 },
+    { "hour": "12", "amount": 960 },
+    { "hour": "13", "amount": 1480 },
+    { "hour": "14", "amount": 1920 },
+    { "hour": "15", "amount": 1360 },
+    { "hour": "16", "amount": 1180 },
+    { "hour": "17", "amount": 740 }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "entries": [
+    { "id": "TRX-9021", "description": "MediSupply Ltd invoice", "reference": "Purchase order #PO-2291", "category": "Inventory", "date": "2026-08-12", "method": "Bank", "amount": -840200, "status": "Pending" },
+    { "id": "TRX-9020", "description": "Daily sales settlement", "reference": "184 transactions", "category": "Revenue", "date": "2026-08-12", "method": "M-Pesa", "amount": 486400, "status": "Cleared" },
+    { "id": "TRX-9019", "description": "HealthCare Pharma invoice", "reference": "Purchase order #PO-2290", "category": "Inventory", "date": "2026-08-10", "method": "Bank", "amount": -412600, "status": "Overdue" },
+    { "id": "TRX-9018", "description": "Staff payroll — August", "reference": "18 employees", "category": "Payroll", "date": "2026-08-05", "method": "Bank", "amount": -480000, "status": "Cleared" },
+    { "id": "TRX-9017", "description": "AfyaPlus Distributors invoice", "reference": "Purchase order #PO-2287", "category": "Inventory", "date": "2026-08-03", "method": "Bank", "amount": -468900, "status": "Overdue" },
+    { "id": "TRX-9016", "description": "Premises rent", "reference": "Q3 2026", "category": "Overheads", "date": "2026-08-01", "method": "Bank", "amount": -186000, "status": "Cleared" },
+    { "id": "TRX-9015", "description": "BioGen Labs invoice", "reference": "Purchase order #PO-2285", "category": "Inventory", "date": "2026-07-30", "method": "Bank", "amount": -232750, "status": "Pending" },
+    { "id": "TRX-9014", "description": "Counter sales — Tuesday", "reference": "162 transactions", "category": "Revenue", "date": "2026-07-29", "method": "Mixed", "amount": 312900, "status": "Cleared" },
+    { "id": "TRX-9013", "description": "Insurance reimbursement", "reference": "AAR Kenya batch 44", "category": "Receivables", "date": "2026-07-28", "method": "Bank", "amount": 96750, "status": "Cleared" },
+    { "id": "TRX-9012", "description": "Marketing — radio spots", "reference": "August campaign", "category": "Marketing", "date": "2026-07-25", "method": "Bank", "amount": -92000, "status": "Cleared" },
+    { "id": "TRX-9011", "description": "Utilities — power and water", "reference": "July billing", "category": "Overheads", "date": "2026-07-22", "method": "Bank", "amount": -54000, "status": "Cleared" },
+    { "id": "TRX-9010", "description": "Vitamin C Syrup restock", "reference": "Purchase order #PO-2293", "category": "Inventory", "date": "2026-07-20", "method": "M-Pesa", "amount": -268400, "status": "Pending" }
+  ],
+  "expenseBreakdown": [
+    { "label": "Inventory purchases", "amount": 1420000, "share": 58, "colorToken": "accent-teal" },
+    { "label": "Payroll", "amount": 480000, "share": 20, "colorToken": "accent-blue" },
+    { "label": "Rent & utilities", "amount": 186000, "share": 8, "colorToken": "accent-amber" },
+    { "label": "Marketing", "amount": 92000, "share": 4, "colorToken": "accent-purple" },
+    { "label": "Other", "amount": 240000, "share": 10, "colorToken": "accent-green" }
+  ],
+  "cashflow": [
+    { "week": "W1", "in": 380, "out": 240 },
+    { "week": "W2", "in": 420, "out": 260 },
+    { "week": "W3", "in": 410, "out": 250 },
+    { "week": "W4", "in": 520, "out": 300 },
+    { "week": "W5", "in": 470, "out": 280 },
+    { "week": "W6", "in": 560, "out": 320 },
+    { "week": "W7", "in": 540, "out": 310 },
+    { "week": "W8", "in": 610, "out": 340 },
+    { "week": "W9", "in": 590, "out": 330 },
+    { "week": "W10", "in": 680, "out": 380 },
+    { "week": "W11", "in": 640, "out": 360 },
+    { "week": "W12", "in": 720, "out": 400 }
+  ]
+}

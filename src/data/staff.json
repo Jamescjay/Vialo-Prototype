@@ -1,0 +1,124 @@
+{
+  "staff": [
+    {
+      "id": "VL-0001",
+      "name": "John Doe",
+      "email": "john.doe@vialo.co.ke",
+      "phone": "+254 722 118 400",
+      "role": "Administrator",
+      "branch": "Nairobi CBD",
+      "twoFactor": true,
+      "status": "Active",
+      "presence": "online",
+      "presenceLabel": "Online now",
+      "joined": "2024-01-04",
+      "lastSignIn": "Today · 08:02",
+      "passwordChanged": "2026-07-22",
+      "createdBy": "System"
+    },
+    {
+      "id": "VL-0006",
+      "name": "Sarah Mwangi",
+      "email": "sarah.m@vialo.co.ke",
+      "phone": "+254 712 660 118",
+      "role": "Cashier",
+      "branch": "Nairobi CBD",
+      "till": "Till 2",
+      "twoFactor": true,
+      "status": "Active",
+      "presence": "online",
+      "presenceLabel": "Online now",
+      "joined": "2026-08-09",
+      "lastSignIn": "Today · 08:02",
+      "passwordChanged": "2026-08-09",
+      "createdBy": "John Doe"
+    },
+    {
+      "id": "VL-0008",
+      "name": "Peter Kamau",
+      "email": "peter.k@vialo.co.ke",
+      "phone": "+254 733 902 114",
+      "role": "Cashier",
+      "branch": "Westlands",
+      "till": "Till 1",
+      "twoFactor": false,
+      "status": "Active",
+      "presence": "offline",
+      "presenceLabel": "Last seen 22 hours ago",
+      "joined": "2025-04-18",
+      "lastSignIn": "Yesterday · 11:40",
+      "passwordChanged": "2026-08-16",
+      "createdBy": "John Doe"
+    },
+    {
+      "id": "VL-0011",
+      "name": "Lucy Achieng",
+      "email": "lucy.a@vialo.co.ke",
+      "phone": "+254 720 553 887",
+      "role": "Stock Keeper",
+      "branch": "Mombasa Rd",
+      "twoFactor": true,
+      "status": "Active",
+      "presence": "leave",
+      "presenceLabel": "OOF · back 24 Aug",
+      "joined": "2025-08-01",
+      "lastSignIn": "3 days ago",
+      "passwordChanged": "2026-05-30",
+      "createdBy": "John Doe"
+    },
+    {
+      "id": "VL-0014",
+      "name": "Nadia Omar",
+      "email": "nadia.o@vialo.co.ke",
+      "phone": "+254 745 110 336",
+      "role": "Pharmacist",
+      "branch": "Mombasa Rd",
+      "twoFactor": false,
+      "status": "Pending login",
+      "presence": "never",
+      "presenceLabel": "Never signed in",
+      "joined": "2026-08-12",
+      "lastSignIn": "—",
+      "passwordChanged": "—",
+      "createdBy": "John Doe",
+      "temporaryPassword": "Vialo-4hM8pQ",
+      "passwordExpiresIn": "31 hours"
+    }
+  ],
+  "roles": [
+    {
+      "id": "Administrator",
+      "label": "Administrator",
+      "description": "Full access to every module including finance and staff accounts.",
+      "permissions": ["Dashboard", "Inventory", "Customers", "Suppliers", "Finance", "Analytics", "Reports", "Administration"]
+    },
+    {
+      "id": "Cashier",
+      "label": "Cashier",
+      "description": "Sell at the till, view stock levels and register customers. No access to finance, analytics or administration.",
+      "permissions": ["Dashboard", "View Stocks", "Customers", "Sales", "POS"]
+    },
+    {
+      "id": "Stock Keeper",
+      "label": "Stock Keeper",
+      "description": "Receive deliveries and keep stock levels accurate.",
+      "permissions": ["Dashboard", "Inventory", "Suppliers"]
+    },
+    {
+      "id": "Pharmacist",
+      "label": "Pharmacist",
+      "description": "Dispense prescriptions and override allergy blocks at the till.",
+      "permissions": ["Dashboard", "View Stocks", "Customers", "Sales", "POS"]
+    }
+  ],
+  "branches": ["Nairobi CBD", "Westlands", "Mombasa Rd"],
+  "auditLog": [
+    { "id": "AUD-1", "at": "Just now", "action": "Account created", "detail": "John Doe created Nadia Omar as Pharmacist · Mombasa Rd" },
+    { "id": "AUD-2", "at": "12 min ago", "action": "Temporary password issued", "detail": "Nadia Omar · expires in 31 hours" },
+    { "id": "AUD-3", "at": "2 hours ago", "action": "Leave recorded", "detail": "Lucy Achieng marked OOF until 24 Aug" },
+    { "id": "AUD-4", "at": "1 hour ago", "action": "Password reset", "detail": "John Doe reset the password for Peter Kamau" },
+    { "id": "AUD-5", "at": "Yesterday", "action": "Role changed", "detail": "Lucy Achieng moved from Cashier to Stock Keeper" },
+    { "id": "AUD-6", "at": "2 days ago", "action": "Two-factor enforced", "detail": "2FA made mandatory for every Administrator account" },
+    { "id": "AUD-7", "at": "1 week ago", "action": "Account created", "detail": "John Doe created Sarah Mwangi as Cashier · Nairobi CBD" }
+  ]
+}

@@ -1,0 +1,122 @@
+/* Vialo design tokens — generated from the Figma "Vialo Theme" variable collection.
+   Do not hand-edit colours here; they mirror the Figma source of truth. */
+
+:root,
+[data-theme='light'] {
+  --bg-page: #f1f6f4;
+  --bg-surface: #ffffff;
+  --bg-surface-2: #f7faf9;
+  --bg-sidebar: #ffffff;
+  --bg-hover: #f1f6f4;
+
+  --border-subtle: #e4ebe9;
+  --border-strong: #cfdad7;
+
+  --text-primary: #0d1f1c;
+  --text-secondary: #5a6b68;
+  --text-tertiary: #8b9a97;
+  --text-on-brand: #ffffff;
+
+  --brand-primary: #12897a;
+  --brand-hover: #0e6f63;
+  --brand-soft: #e3f5f1;
+  --brand-on-soft: #0e6f63;
+
+  --hero-from: #12816f;
+  --hero-to: #0a4f49;
+
+  --success-bg: #dcfce7;
+  --success-fg: #15803d;
+  --warn-bg: #fef3c7;
+  --warn-fg: #b45309;
+  --danger-bg: #fee2e2;
+  --danger-fg: #b91c1c;
+  --info-bg: #dbeafe;
+  --info-fg: #1d4ed8;
+
+  --accent-blue: #2563eb;
+  --accent-green: #16a34a;
+  --accent-amber: #f59e0b;
+  --accent-red: #ef4444;
+  --accent-purple: #7c3aed;
+  --accent-teal: #12897a;
+
+  --scrim: rgba(5, 20, 18, 0.45);
+  --shadow-card: 0 1px 2px rgba(13, 31, 28, 0.04);
+  --shadow-pop: 0 14px 32px -8px rgba(5, 20, 18, 0.2);
+  --shadow-modal: 0 24px 56px -12px rgba(5, 20, 18, 0.32);
+  --shadow-drawer: -16px 0 48px -8px rgba(5, 20, 18, 0.28);
+  color-scheme: light;
+}
+
+[data-theme='dark'] {
+  --bg-page: #06201e;
+  --bg-surface: #0b2a28;
+  --bg-surface-2: #10332f;
+  --bg-sidebar: #082421;
+  --bg-hover: #123b37;
+
+  --border-subtle: #1b3d39;
+  --border-strong: #24504b;
+
+  --text-primary: #f1f7f6;
+  --text-secondary: #a3bab6;
+  --text-tertiary: #7a928e;
+  --text-on-brand: #04211e;
+
+  --brand-primary: #2ab3a0;
+  --brand-hover: #35c6b2;
+  --brand-soft: #10403a;
+  --brand-on-soft: #7fe3d3;
+
+  --hero-from: #0e6b5e;
+  --hero-to: #06322f;
+
+  --success-bg: #10352a;
+  --success-fg: #6ee7a8;
+  --warn-bg: #3a2e0e;
+  --warn-fg: #fbbf24;
+  --danger-bg: #3b1b1b;
+  --danger-fg: #fca5a5;
+  --info-bg: #14263f;
+  --info-fg: #93c5fd;
+
+  --accent-blue: #60a5fa;
+  --accent-green: #4ade80;
+  --accent-amber: #fbbf24;
+  --accent-red: #f87171;
+  --accent-purple: #a78bfa;
+  --accent-teal: #2ab3a0;
+
+  --scrim: rgba(2, 10, 9, 0.6);
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-pop: 0 14px 32px -8px rgba(0, 0, 0, 0.55);
+  --shadow-modal: 0 24px 56px -12px rgba(0, 0, 0, 0.6);
+  --shadow-drawer: -16px 0 48px -8px rgba(0, 0, 0, 0.55);
+  color-scheme: dark;
+}
+
+:root {
+  /* Type — Inter for UI, Plus Jakarta Sans for display */
+  --font-ui: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: 'Plus Jakarta Sans Variable', 'Plus Jakarta Sans', var(--font-ui);
+
+  /* Layout metrics lifted from the Figma frames */
+  --sidebar-w: 248px;
+  --sidebar-w-collapsed: 84px;
+  --topbar-h: 72px;
+  --content-pad-x: 32px;
+  --content-pad-y: 24px;
+  --content-gap: 24px;
+
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-2xl: 18px;
+  --radius-pill: 999px;
+
+  --row-h: 56px;
+  --control-h: 40px;
+  --control-h-sm: 32px;
+}

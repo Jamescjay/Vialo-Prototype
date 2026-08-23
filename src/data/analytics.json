@@ -1,0 +1,30 @@
+{
+  "kpis": [
+    { "id": "KPI-1", "metric": "Total revenue", "scope": "All channels", "current": "KES 4.86M", "previous": "KES 4.11M", "change": "+18.4%", "direction": "up", "target": "KES 5.00M", "status": "On track", "area": "Sales and revenue" },
+    { "id": "KPI-2", "metric": "Gross profit margin", "scope": "After cost of goods", "current": "25.5%", "previous": "22.8%", "change": "+2.7pp", "direction": "up", "target": "26.0%", "status": "On track", "area": "Sales and revenue" },
+    { "id": "KPI-3", "metric": "Stock-out incidents", "scope": "Per month", "current": "8", "previous": "14", "change": "−42.9%", "direction": "down", "target": "5", "status": "Watch", "area": "Stock and turnover" },
+    { "id": "KPI-4", "metric": "Expiry write-offs", "scope": "Value lost", "current": "KES 62k", "previous": "KES 58k", "change": "+6.9%", "direction": "up", "target": "KES 40k", "status": "Off track", "area": "Stock and turnover" },
+    { "id": "KPI-5", "metric": "Stock-out rate", "scope": "Across 8 categories", "current": "2.1%", "previous": "3.4%", "change": "−1.3pts", "direction": "down", "target": "2.0%", "status": "On track", "area": "Stock and turnover" },
+    { "id": "KPI-6", "metric": "Prescriptions filled", "scope": "This period", "current": "2,847", "previous": "2,540", "change": "+12.1%", "direction": "up", "target": "3,000", "status": "Watch", "area": "Sales and revenue" },
+    { "id": "KPI-7", "metric": "New customers", "scope": "First purchase", "current": "128", "previous": "96", "change": "+33.3%", "direction": "up", "target": "120", "status": "On track", "area": "Sales and revenue" },
+    { "id": "KPI-8", "metric": "Inventory turnover", "scope": "Times per year", "current": "6.2x", "previous": "5.4x", "change": "+14.8%", "direction": "up", "target": "6.5x", "status": "Watch", "area": "Stock and turnover" }
+  ],
+  "revenueTrend": [
+    { "month": "Mar", "revenue": 3.42, "profit": 0.82, "expenses": 1.94 },
+    { "month": "Apr", "revenue": 3.58, "profit": 0.88, "expenses": 1.98 },
+    { "month": "May", "revenue": 3.94, "profit": 0.96, "expenses": 2.04 },
+    { "month": "Jun", "revenue": 4.11, "profit": 1.02, "expenses": 2.09 },
+    { "month": "Jul", "revenue": 4.48, "profit": 1.14, "expenses": 2.14 },
+    { "month": "Aug", "revenue": 4.86, "profit": 1.24, "expenses": 2.18 }
+  ],
+  "inventoryDistribution": [
+    { "label": "Tablets", "value": 5138, "share": 40, "colorToken": "accent-blue" },
+    { "label": "Capsules", "value": 3211, "share": 25, "colorToken": "accent-teal" },
+    { "label": "Syrups", "value": 1926, "share": 15, "colorToken": "accent-green" },
+    { "label": "Injections", "value": 1284, "share": 10, "colorToken": "accent-amber" },
+    { "label": "Supplies", "value": 1286, "share": 10, "colorToken": "accent-purple" }
+  ],
+  "totalStock": 12845,
+  "periods": ["Last 30 days", "Last 3 months", "Last 6 months", "Year to date", "Custom range"],
+  "activePeriod": "Last 6 months"
+}

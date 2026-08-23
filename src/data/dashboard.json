@@ -1,0 +1,64 @@
+{
+  "admin": {
+    "greeting": "Good Morning, John",
+    "subtitle": "Here is what is happening across your pharmacy today.",
+    "badge": "All systems operational",
+    "stats": [
+      { "id": "revenue", "label": "Total Revenue", "value": "KES 4.86M", "caption": "vs last month", "delta": "+18.4%", "direction": "up", "icon": "cash", "accent": "accent-teal" },
+      { "id": "stock", "label": "Medicines in Stock", "value": "12,845", "caption": "New inventory", "delta": "+320", "direction": "up", "icon": "box", "accent": "accent-blue" },
+      { "id": "prescriptions", "label": "Active Prescriptions", "value": "2,847", "caption": "This week", "delta": "+12%", "direction": "up", "icon": "report", "accent": "accent-green" },
+      { "id": "lowstock", "label": "Low Stock Alerts", "value": "37", "caption": "Needs attention", "delta": "12 urgent", "direction": "down", "icon": "warning", "accent": "accent-amber" },
+      { "id": "expiring", "label": "Expiring Soon", "value": "56", "caption": "Review batches", "delta": "30 days", "direction": "down", "icon": "clock", "accent": "accent-red" },
+      { "id": "suppliers", "label": "Suppliers Pending", "value": "14", "caption": "Awaiting delivery", "delta": "+2", "direction": "up", "icon": "truck", "accent": "accent-purple" }
+    ],
+    "alerts": [
+      { "id": "AL-1", "title": "8 medicines out of stock", "detail": "Customers cannot be served these", "tone": "danger", "link": "/admin/inventory" },
+      { "id": "AL-2", "title": "12 batches expire within 30 days", "detail": "Do not dispense past expiry", "tone": "warn", "link": "/admin/inventory" },
+      { "id": "AL-3", "title": "5 supplier invoices overdue", "detail": "KES 640k across 3 suppliers", "tone": "warn", "link": "/admin/finance" },
+      { "id": "AL-4", "title": "1 account pending first login", "detail": "Temporary password expires in 31h", "tone": "info", "link": "/admin/administration" }
+    ]
+  },
+  "cashier": {
+    "greeting": "Good Morning, Sarah",
+    "subtitle": "Your shift runs 08:00 AM – 05:00 PM. Ring up sales, check stock and look after customers from here.",
+    "badge": "All systems operational",
+    "stats": [
+      { "id": "today", "label": "Today's Sales", "value": "KES 8,940", "caption": "184 transactions", "delta": "+9.2%", "direction": "up", "icon": "cash", "accent": "accent-teal" },
+      { "id": "avg", "label": "Avg. Transaction", "value": "KES 486", "caption": "Per customer", "delta": "+4.1%", "direction": "up", "icon": "trend", "accent": "accent-green" },
+      { "id": "items", "label": "Items Sold", "value": "1,204", "caption": "Across 6 categories", "delta": "+12%", "direction": "up", "icon": "cart", "accent": "accent-blue" },
+      { "id": "low", "label": "Low Stock Alerts", "value": "23", "caption": "Tell the stock keeper", "delta": "6 urgent", "direction": "down", "icon": "warning", "accent": "accent-amber" },
+      { "id": "expiring", "label": "Expiring Soon", "value": "12", "caption": "Do not dispense", "delta": "30 days", "direction": "down", "icon": "clock", "accent": "accent-red" },
+      { "id": "served", "label": "Customers Served", "value": "96", "caption": "This shift", "delta": "+14", "direction": "up", "icon": "user", "accent": "accent-purple" }
+    ],
+    "alerts": [
+      { "id": "CA-1", "title": "23 medicines low on stock", "detail": "Sell with care — tell the stock keeper", "tone": "warn", "link": "/cashier/stocks" },
+      { "id": "CA-2", "title": "12 batches expire within 30 days", "detail": "Do not dispense past expiry", "tone": "warn", "link": "/cashier/stocks" },
+      { "id": "CA-3", "title": "8 medicines out of stock", "detail": "Do not promise these to customers", "tone": "danger", "link": "/cashier/stocks" }
+    ],
+    "shift": {
+      "till": "Till 2",
+      "branch": "Nairobi CBD",
+      "start": "08:00",
+      "end": "17:00",
+      "transactionsToday": 184,
+      "compliance": "98%",
+      "openingFloat": 5000,
+      "expectedCash": 48200
+    }
+  },
+  "watchList": [
+    { "medicineId": "PHM-002", "name": "Amoxicillin 250mg", "detail": "140 of 300 left", "status": "Low stock" },
+    { "medicineId": "PHM-005", "name": "Metformin 850mg", "detail": "88 of 250 left", "status": "Low stock" },
+    { "medicineId": "PHM-003", "name": "Insulin Injection", "detail": "35 of 100 left", "status": "Critical" },
+    { "medicineId": "PHM-009", "name": "Salbutamol Inhaler", "detail": "Expires Aug 2026", "status": "Critical" },
+    { "medicineId": "PHM-008", "name": "Zinc Tablets", "detail": "120 of 200 left", "status": "Low stock" }
+  ],
+  "revenueTrend": [
+    { "month": "Mar", "value": 3.42 },
+    { "month": "Apr", "value": 3.58 },
+    { "month": "May", "value": 3.94 },
+    { "month": "Jun", "value": 4.11 },
+    { "month": "Jul", "value": 4.48 },
+    { "month": "Aug", "value": 4.86 }
+  ]
+}

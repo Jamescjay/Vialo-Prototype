@@ -1,0 +1,297 @@
+.shell {
+  display: flex;
+  min-height: 100vh;
+  background: var(--bg-page);
+}
+
+/* ------------------------------------------------------------- Sidebar */
+.sidebar {
+  position: sticky;
+  top: 0;
+  flex: none;
+  width: var(--sidebar-w);
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 24px 16px;
+  background: var(--bg-sidebar);
+  border-right: 1px solid var(--border-subtle);
+  transition: width 0.2s ease;
+  z-index: 30;
+}
+.sidebar--collapsed {
+  width: var(--sidebar-w-collapsed);
+  align-items: center;
+}
+.sidebar__brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 8px;
+}
+.sidebar__logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-xl);
+  background: linear-gradient(140deg, var(--hero-from), var(--hero-to));
+  color: #fff;
+  font-size: 22px;
+  font-weight: 700;
+}
+.sidebar__name {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 18px;
+  line-height: 24px;
+}
+.sidebar__workspace {
+  font-size: 11px;
+  color: var(--text-tertiary);
+}
+.sidebar__section {
+  padding: 0 8px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  color: var(--text-tertiary);
+}
+.sidebar__nav {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+}
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 44px;
+  padding: 0 16px;
+  border-radius: var(--radius-lg);
+  color: var(--text-secondary);
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+.nav-item:hover {
+  background: var(--bg-hover);
+  color: var(--text-primary);
+}
+.nav-item--active {
+  background: var(--brand-primary);
+  color: var(--text-on-brand);
+  font-weight: 600;
+}
+.nav-item--active:hover {
+  background: var(--brand-hover);
+  color: var(--text-on-brand);
+}
+.sidebar--collapsed .nav-item {
+  justify-content: center;
+  padding: 0;
+  width: 52px;
+}
+.sidebar--collapsed .nav-item span:last-child,
+.sidebar--collapsed .sidebar__section,
+.sidebar--collapsed .sidebar__brand > div,
+.sidebar--collapsed .promo {
+  display: none;
+}
+.promo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 18px;
+  border-radius: var(--radius-xl);
+  background: linear-gradient(150deg, var(--hero-from), var(--hero-to));
+  color: #fff;
+}
+.promo__title {
+  font-size: 14px;
+  font-weight: 700;
+}
+.promo__sub {
+  font-size: 11px;
+  line-height: 16px;
+  opacity: 0.86;
+}
+
+/* -------------------------------------------------------------- Topbar */
+.main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  height: var(--topbar-h);
+  padding: 0 var(--content-pad-x);
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--border-subtle);
+}
+.topbar__title {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 28px;
+  white-space: nowrap;
+}
+.topbar__spacer {
+  flex: 1;
+}
+.topbar__search {
+  width: 360px;
+  max-width: 38vw;
+  position: relative;
+}
+.topbar__actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.topbar__user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 6px 0 0;
+  background: transparent;
+  border: 0;
+  border-radius: var(--radius-md);
+}
+.topbar__user:hover {
+  background: var(--bg-hover);
+}
+.topbar__user-name {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 18px;
+  text-align: left;
+}
+.topbar__user-role {
+  font-size: 11px;
+  color: var(--text-tertiary);
+  text-align: left;
+}
+@media (max-width: 900px) {
+  .topbar__user-name,
+  .topbar__user-role,
+  .topbar__title {
+    display: none;
+  }
+}
+
+/* ------------------------------------------------------------- Content */
+.content {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--content-gap);
+  padding: var(--content-pad-y) var(--content-pad-x) 40px;
+}
+.row-2 {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+  gap: var(--content-gap);
+}
+@media (max-width: 1180px) {
+  .row-2 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* ---------------------------------------------------------------- Hero */
+.hero {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 32px;
+  border-radius: var(--radius-xl);
+  background: linear-gradient(120deg, var(--hero-from), var(--hero-to));
+  color: #fff;
+}
+.hero__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  align-self: flex-start;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.16);
+  font-size: 11px;
+  font-weight: 600;
+}
+.hero__badge::before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: #6ee7a8;
+}
+.hero__title {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 30px;
+  line-height: 38px;
+  letter-spacing: -0.02em;
+}
+.hero__sub {
+  font-size: 13px;
+  line-height: 20px;
+  opacity: 0.88;
+  max-width: 680px;
+}
+.hero__actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 6px;
+}
+.hero__meta {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  font-size: 12px;
+  opacity: 0.9;
+  flex-wrap: wrap;
+}
+/* Derived from the Figma "Watermark" node: rotated bbox sits 89px from the
+   banner's right edge and bleeds 23px below it. */
+.hero__watermark {
+  position: absolute;
+  right: 144px;
+  bottom: -10px;
+  pointer-events: none;
+}
+.hero .btn--secondary {
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(255, 255, 255, 0.24);
+  color: #fff;
+}
+.hero .btn--secondary:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
+.hero .btn--primary {
+  background: #fff;
+  color: var(--hero-to);
+}
+.hero .btn--primary:hover {
+  background: rgba(255, 255, 255, 0.9);
+}

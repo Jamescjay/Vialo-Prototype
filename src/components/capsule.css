@@ -1,0 +1,27 @@
+/* Tablet/capsule watermark — mirrors the Figma "Watermark" node.
+
+   Capsule: stroke only, corner radius = half the width.
+   Seam:    a sibling rectangle in Figma sharing the same transform, running
+            across the centre of the capsule at the full body width.
+   Both carry the matrix [0.788, -0.616; 0.616, 0.788]. Figma's rotation is
+   counter-clockwise-positive and CSS is clockwise-positive, so the design's
+   -38° becomes +38deg here.                                                */
+.capsule-mark {
+  position: absolute;
+  display: block;
+  box-sizing: border-box;
+  border-style: solid;
+  border-radius: var(--radius-pill);
+  transform: rotate(38deg);
+  pointer-events: none;
+}
+
+.capsule-mark--seam::after {
+  content: '';
+  position: absolute;
+  left: var(--seam-left);
+  top: var(--seam-top);
+  width: var(--seam-w);
+  height: var(--seam-h);
+  background: var(--seam-color);
+}

@@ -1,0 +1,26 @@
+{
+  "suppliers": [
+    { "id": "SUP-01", "name": "MediSupply Ltd", "location": "Nairobi", "years": 12, "rating": 4.8, "contact": "+254 733 118 224", "email": "orders@medisupply.co.ke", "terms": "30 days net", "status": "Approved" },
+    { "id": "SUP-02", "name": "HealthCare Pharma", "location": "Mombasa", "years": 8, "rating": 4.5, "contact": "+254 711 620 004", "email": "supply@healthcarepharma.co.ke", "terms": "45 days net", "status": "Approved" },
+    { "id": "SUP-03", "name": "Global Medical", "location": "Kisumu", "years": 5, "rating": 4.2, "contact": "+254 745 883 190", "email": "hello@globalmedical.co.ke", "terms": "30 days net", "status": "Approved" },
+    { "id": "SUP-04", "name": "BioGen Labs", "location": "Nairobi", "years": 3, "rating": 4.0, "contact": "+254 720 447 552", "email": "sales@biogenlabs.co.ke", "terms": "14 days net", "status": "Approved" },
+    { "id": "SUP-05", "name": "AfyaPlus Distributors", "location": "Nakuru", "years": 6, "rating": 4.4, "contact": "+254 726 118 003", "email": "afyaplus@dist.co.ke", "terms": "30 days net", "status": "Approved" },
+    { "id": "SUP-06", "name": "PharmaLink EA", "location": "Eldoret", "years": 4, "rating": 3.9, "contact": "+254 799 220 118", "email": "info@pharmalink.co.ke", "terms": "21 days net", "status": "Approved" }
+  ],
+  "purchaseOrders": [
+    { "id": "PO-2291", "supplierId": "SUP-01", "items": 48, "ordered": "2026-08-12", "expected": "2026-08-19", "value": 840200, "status": "Awaiting", "received": 0, "deliveryPoint": "Main branch store" },
+    { "id": "PO-2290", "supplierId": "SUP-02", "items": 22, "ordered": "2026-08-10", "expected": "2026-08-16", "value": 412600, "status": "Delayed", "received": 0, "deliveryPoint": "Main branch store" },
+    { "id": "PO-2288", "supplierId": "SUP-03", "items": 64, "ordered": "2026-08-04", "expected": "2026-08-11", "value": 1120000, "status": "Delivered", "received": 64, "deliveryPoint": "Main branch store" },
+    { "id": "PO-2287", "supplierId": "SUP-05", "items": 26, "ordered": "2026-08-03", "expected": "2026-08-10", "value": 468900, "status": "Delayed", "received": 0, "deliveryPoint": "Westlands store" },
+    { "id": "PO-2286", "supplierId": "SUP-04", "items": 18, "ordered": "2026-08-01", "expected": "2026-08-08", "value": 286400, "status": "Delivered", "received": 18, "deliveryPoint": "Main branch store" },
+    { "id": "PO-2285", "supplierId": "SUP-04", "items": 15, "ordered": "2026-07-30", "expected": "2026-08-06", "value": 232750, "status": "Delayed", "received": 0, "deliveryPoint": "Mombasa Rd store" },
+    { "id": "PO-2284", "supplierId": "SUP-05", "items": 31, "ordered": "2026-07-28", "expected": "2026-08-05", "value": 540800, "status": "Invoiced", "received": 31, "deliveryPoint": "Main branch store" },
+    { "id": "PO-2283", "supplierId": "SUP-06", "items": 19, "ordered": "2026-07-26", "expected": "2026-08-02", "value": 305400, "status": "Delayed", "received": 0, "deliveryPoint": "Westlands store" },
+    { "id": "PO-2281", "supplierId": "SUP-06", "items": 12, "ordered": "2026-07-22", "expected": "2026-07-29", "value": 168300, "status": "Delivered", "received": 12, "deliveryPoint": "Main branch store" },
+    { "id": "PO-2292", "supplierId": "SUP-02", "items": 32, "ordered": "2026-08-13", "expected": "2026-08-21", "value": 512800, "status": "Awaiting", "received": 0, "deliveryPoint": "Main branch store" },
+    { "id": "PO-2293", "supplierId": "SUP-05", "items": 18, "ordered": "2026-08-13", "expected": "2026-08-20", "value": 268400, "status": "Delayed", "received": 0, "deliveryPoint": "Mombasa Rd store" },
+    { "id": "PO-2294", "supplierId": "SUP-03", "items": 64, "ordered": "2026-08-14", "expected": "2026-08-24", "value": 1120000, "status": "Delivered", "received": 64, "deliveryPoint": "Main branch store" },
+    { "id": "PO-2295", "supplierId": "SUP-01", "items": 21, "ordered": "2026-08-14", "expected": "2026-08-22", "value": 340900, "status": "Delivered", "received": 21, "deliveryPoint": "Westlands store" },
+    { "id": "PO-2296", "supplierId": "SUP-04", "items": 40, "ordered": "2026-08-15", "expected": "2026-08-25", "value": 702150, "status": "Invoiced", "received": 40, "deliveryPoint": "Main branch store" }
+  ]
+}

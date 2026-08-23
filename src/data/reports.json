@@ -1,0 +1,20 @@
+{
+  "templates": [
+    { "id": "TPL-sales", "title": "Sales Report", "description": "Daily, weekly and monthly sales", "icon": "cash", "type": "Sales", "accent": "accent-teal" },
+    { "id": "TPL-inventory", "title": "Inventory Report", "description": "Stock levels, movement and valuation", "icon": "box", "type": "Inventory", "accent": "accent-blue" },
+    { "id": "TPL-expiry", "title": "Expiry Report", "description": "Batches expiring in the next 90 days", "icon": "clock", "type": "Expiry", "accent": "accent-amber" },
+    { "id": "TPL-financial", "title": "Financial Report", "description": "P&L, cashflow and tax summaries", "icon": "card", "type": "Financial", "accent": "accent-purple" }
+  ],
+  "reports": [
+    { "id": "RPT-1", "title": "August Sales Summary", "file": "sales-aug-2026.pdf", "type": "Sales", "period": "01–12 Aug 2026", "generatedBy": "John Doe", "created": "2026-08-12", "size": "1.4 MB", "status": "Ready", "scheduled": false },
+    { "id": "RPT-2", "title": "Stock Valuation Q3", "file": "stock-q3-2026.xlsx", "type": "Inventory", "period": "Jul–Sep 2026", "generatedBy": "John Doe", "created": "2026-08-10", "size": "820 KB", "status": "Ready", "scheduled": false },
+    { "id": "RPT-3", "title": "Expiry Watchlist", "file": "expiry-90d.pdf", "type": "Expiry", "period": "Next 90 days", "generatedBy": "System", "created": "2026-08-09", "size": "340 KB", "status": "Generating", "scheduled": true },
+    { "id": "RPT-4", "title": "Profit & Loss FY26", "file": "pnl-fy2026.pdf", "type": "Financial", "period": "Jan–Dec 2026", "generatedBy": "John Doe", "created": "2026-08-02", "size": "2.1 MB", "status": "Ready", "scheduled": false },
+    { "id": "RPT-5", "title": "Customer Loyalty Review", "file": "loyalty-2026.pdf", "type": "Customers", "period": "Jan–Aug 2026", "generatedBy": "Sarah Mwangi", "created": "2026-07-28", "size": "960 KB", "status": "Failed", "scheduled": false },
+    { "id": "RPT-6", "title": "Supplier Performance", "file": "suppliers-q3.xlsx", "type": "Inventory", "period": "Jul–Sep 2026", "generatedBy": "John Doe", "created": "2026-07-24", "size": "540 KB", "status": "Ready", "scheduled": true },
+    { "id": "RPT-7", "title": "Weekly Sales Digest", "file": "sales-wk32.pdf", "type": "Sales", "period": "Week 32", "generatedBy": "System", "created": "2026-07-20", "size": "280 KB", "status": "Ready", "scheduled": true },
+    { "id": "RPT-8", "title": "VAT Return Draft", "file": "vat-q2-2026.pdf", "type": "Financial", "period": "Apr–Jun 2026", "generatedBy": "John Doe", "created": "2026-07-14", "size": "1.1 MB", "status": "Ready", "scheduled": false },
+    { "id": "RPT-9", "title": "Stock Movement Audit", "file": "movement-jul.xlsx", "type": "Inventory", "period": "Jul 2026", "generatedBy": "System", "created": "2026-07-08", "size": "1.8 MB", "status": "Ready", "scheduled": true },
+    { "id": "RPT-10", "title": "Expiry Write-offs", "file": "writeoffs-h1.pdf", "type": "Expiry", "period": "Jan–Jun 2026", "generatedBy": "John Doe", "created": "2026-07-02", "size": "420 KB", "status": "Ready", "scheduled": false }
+  ]
+}
